@@ -113,3 +113,7 @@ All Tier A/B results regenerate deterministically from fixed seeds.
 cd paper
 tectonic paper.tex     # or: pdflatex paper.tex
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE). To cite this work, use [CITATION.cff](CITATION.cff) (GitHub's "Cite this repository" button).
